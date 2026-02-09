@@ -26,7 +26,7 @@ A modern, interactive web application to visualize and analyze Disk Scheduling A
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/yourusername/disk-scheduler.git](https://github.com/yourusername/disk-scheduler.git)
+    git clone [https://github.com/aadithya-vimal/Disk-Scheduling-Algorithm-Simulator](https://github.com/aadithya-vimal/Disk-Scheduling-Algorithm-Simulator)
     cd disk-scheduler
     ```
 
